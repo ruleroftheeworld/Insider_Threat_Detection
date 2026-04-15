@@ -1,0 +1,41 @@
+# ======================
+# DATASET
+# ======================
+data/
+r4.2.tar*
+*.bz2
+*.tar
+
+# ======================
+# OUTPUTS
+# ======================
+outputs/
+*.csv
+*.json
+*.gpickle
+
+# ======================
+# PLOTS (optional)
+# ======================
+plots/
+!plots/eval_confusion_matrices.png
+!plots/eval_roc_pr_curves.png
+!plots/refinement_before_vs_after.png
+
+# ======================
+# PYTHON
+# ======================
+__pycache__/
+*.pyc
+
+# ======================
+# ENV
+# ======================
+venv/
+.venv/
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db

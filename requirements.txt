@@ -1,0 +1,11 @@
+pandas
+numpy
+networkx
+node2vec
+hdbscan
+matplotlib
+seaborn
+plotly
+streamlit
+scikit-learn
+tqdm
